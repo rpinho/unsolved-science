@@ -1,0 +1,289 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-08T15:11:33Z",
+  "window_hours": 48,
+  "categories": [
+    "cs.DS",
+    "cs.LO",
+    "math.CO",
+    "quant-ph",
+    "q-bio.QM",
+    "cond-mat.mtrl-sci"
+  ],
+  "model": "offline-heuristic",
+  "max_candidates": 10,
+  "stats": {
+    "fetched": 100,
+    "signal_matched": 40,
+    "extracted": 25,
+    "deduplicated": 0,
+    "staged": 10
+  },
+  "candidates": [
+    {
+      "paper_id": "2612.11299",
+      "title": "Counting and Concentration on Pseudorandom Hypergraphs",
+      "authors": [
+        "Arpon Basu",
+        "Max Hopkins"
+      ],
+      "domain": "Formal Sciences",
+      "claim_or_lemma": "Generalizing Hoeffding's bound for U-statistics (JASA '63), Dikstein and Hopkins (FOCS '24) Dikstein and Hopkins (FOCS '24) proved that for any $F \\subset X(k)$ of a sufficiently strong local-spectral expander $X$, the probability a random $s \\sim X(d)$ over-samples $F$ is at most \\[ \\Pr_{s \\sim X(d)}[\\mathbb{E}_{t \\subset s}[t \\in F] > μ(F) + α] \\leq \\exp\\left(-Ω\\left(α^2 \\frac{d}{k}\\right)\\right), \\] and that this is tight for worst-case $F$ despite the sum $\\mathbb{E}_{t \\subset s}[t \\in F]$ involving ${d \\choose k}$ indicators.",
+      "implicit_invariant": "The claimed lemma, bound, worst-case, tight theorem holds universally over all boundary parameters without hidden non-degeneracy, parity, or small-n exceptions.",
+      "suggested_verifier_plugin": "math_lean",
+      "testable_edge_case_hint": "Exhaustively test small boundary instances (n = 2..12, degenerate/disconnected graphs, extreme ratios) to hunt for edge-case counterexamples or missing hypotheses, then check in Lean 4.",
+      "arxiv_url": "https://arxiv.org/abs/2612.11299",
+      "primary_category": "math.CO",
+      "published": "2026-12-07T15:27:12Z",
+      "signal_score": 0.96,
+      "matched_signals": [
+        "lemma",
+        "bound",
+        "worst-case",
+        "tight",
+        "hardness"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.2988
+    },
+    {
+      "paper_id": "2612.11583",
+      "title": "The worst-case depth of Clifford circuits is asymptotically $4n/\\log_2 n$",
+      "authors": [
+        "Shiro Tamiya"
+      ],
+      "domain": "Physical Sciences",
+      "claim_or_lemma": "Beyond the asymptotic bound, we provide a heuristic variant of our synthesis algorithm and obtain shallower circuits than the construction of Maslov and Zindorf [IEEE Trans.\\ Quantum Eng.\\ 3, 1 (2022)] for uniformly sampled Clifford operators on $16$ to $4096$ qubits.",
+      "implicit_invariant": "The claimed quantum bound, algorithm, worst-case, lower bound bound holds across non-commuting error channels, finite-size codes, and boundary stabilizer weights.",
+      "suggested_verifier_plugin": "physics_quantum",
+      "testable_edge_case_hint": "Test small qubit/code instances (n <= 16) under adversarial Pauli/correlated noise or degenerate Hamiltonians using exact statevector/GF(2) simulation.",
+      "arxiv_url": "https://arxiv.org/abs/2612.11583",
+      "primary_category": "quant-ph",
+      "published": "2026-12-07T17:59:32Z",
+      "signal_score": 0.88,
+      "matched_signals": [
+        "bound",
+        "algorithm",
+        "worst-case",
+        "lower bound",
+        "optimal"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.135
+    },
+    {
+      "paper_id": "2612.11460",
+      "title": "Trees with Benefits: Stochastic Hop-Constrained Ramsey-Type Embeddings with Logarithmic Expected Distortion",
+      "authors": [
+        "Arnold Filtser",
+        "Goran Zuzic"
+      ],
+      "domain": "Formal Sciences",
+      "claim_or_lemma": "We show that our bounds are tight (up to second-order terms) for each of the three parameters independently, even when the other two parameters are unrestricted and the target is allowed to be an arbitrary tree rather than being restricted to an HST.",
+      "implicit_invariant": "The stated bound, algorithm, worst-case, tight guarantee holds across all admissible inputs, tie-breaking rules, and carry-in/boundary states without unstated regularity assumptions.",
+      "suggested_verifier_plugin": "cs_algorithms",
+      "testable_edge_case_hint": "Search small finite instances (n <= 8, non-uniform weights, non-synchronous release / carry-in jobs, or adversarial tie-breaking) with a Python/SMT counterexample script and formalize any violation in Lean 4.",
+      "arxiv_url": "https://arxiv.org/abs/2612.11460",
+      "primary_category": "cs.DS",
+      "published": "2026-12-07T16:49:28Z",
+      "signal_score": 0.86,
+      "matched_signals": [
+        "bound",
+        "algorithm",
+        "worst-case",
+        "tight",
+        "optimal"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.1698
+    },
+    {
+      "paper_id": "2612.11684",
+      "title": "Near-Optimal Streaming Submodular Maximization over Matroids",
+      "authors": [
+        "MohammadTaghi Hajiaghayi",
+        "Danny Mittal",
+        "Morteza Monemizadeh"
+      ],
+      "domain": "Formal Sciences",
+      "claim_or_lemma": "For a single pass, the best known approximation ratio is $ρ_{*}\\approx 0.3178$, due to Feldman, Liu, Norouzi-Fard, Svensson and Zenklusen (\\emph{Math.\\ Oper.\\ Res.}, 2026)~\\cite{FLNSZ22}, while no hardness result below $1/2$ was known; $1/2$ is tight for a cardinality constraint (Feldman, Norouzi-Fard, Svensson and Zenklusen, \\emph{J.~ACM}, 2023)~\\cite{FNSZ20}.",
+      "implicit_invariant": "The stated algorithm, tight, necessary and sufficient, approximation guarantee holds across all admissible inputs, tie-breaking rules, and carry-in/boundary states without unstated regularity assumptions.",
+      "suggested_verifier_plugin": "cs_algorithms",
+      "testable_edge_case_hint": "Search small finite instances (n <= 8, non-uniform weights, non-synchronous release / carry-in jobs, or adversarial tie-breaking) with a Python/SMT counterexample script and formalize any violation in Lean 4.",
+      "arxiv_url": "https://arxiv.org/abs/2612.11684",
+      "primary_category": "cs.DS",
+      "published": "2026-12-07T18:53:07Z",
+      "signal_score": 0.76,
+      "matched_signals": [
+        "algorithm",
+        "tight",
+        "necessary and sufficient",
+        "approximation",
+        "optimal",
+        "hardness"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.1195
+    },
+    {
+      "paper_id": "2612.11694",
+      "title": "Batched Grover Search for Problems in Computational Geometry",
+      "authors": [
+        "Khaled Elbassioni",
+        "Saurabh Ray"
+      ],
+      "domain": "Physical Sciences",
+      "claim_or_lemma": "Our second contribution is a transfer lemma, which turns every randomized classical algorithm that accesses its input through such batches into a quantum algorithm; for algorithms expressible through batched queries, designing a quantum algorithm reduces to designing and analyzing a classical one.",
+      "implicit_invariant": "The claimed quantum lemma, bound, algorithm, optimal bound holds across non-commuting error channels, finite-size codes, and boundary stabilizer weights.",
+      "suggested_verifier_plugin": "physics_quantum",
+      "testable_edge_case_hint": "Test small qubit/code instances (n <= 16) under adversarial Pauli/correlated noise or degenerate Hamiltonians using exact statevector/GF(2) simulation.",
+      "arxiv_url": "https://arxiv.org/abs/2612.11694",
+      "primary_category": "quant-ph",
+      "published": "2026-12-07T18:55:08Z",
+      "signal_score": 0.76,
+      "matched_signals": [
+        "lemma",
+        "bound",
+        "algorithm",
+        "optimal"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.3114
+    },
+    {
+      "paper_id": "2612.11096",
+      "title": "Quantum Memory Advantage for Nonadaptive Unitary Tomography",
+      "authors": [
+        "Congcong Zheng",
+        "Kun Wang",
+        "Xutao Yu",
+        "Zaichen Zhang"
+      ],
+      "domain": "Physical Sciences",
+      "claim_or_lemma": "Our lower bound shows that this overhead is unavoidable up to logarithmic factors in $d$, even when the ancillary dimension is polynomial in $d$.",
+      "implicit_invariant": "The claimed quantum bound, algorithm, lower bound, optimal bound holds across non-commuting error channels, finite-size codes, and boundary stabilizer weights.",
+      "suggested_verifier_plugin": "physics_quantum",
+      "testable_edge_case_hint": "Test small qubit/code instances (n <= 16) under adversarial Pauli/correlated noise or degenerate Hamiltonians using exact statevector/GF(2) simulation.",
+      "arxiv_url": "https://arxiv.org/abs/2612.11096",
+      "primary_category": "quant-ph",
+      "published": "2026-12-07T13:48:11Z",
+      "signal_score": 0.64,
+      "matched_signals": [
+        "bound",
+        "algorithm",
+        "lower bound",
+        "optimal"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.1734
+    },
+    {
+      "paper_id": "2612.11324",
+      "title": "An Exponential Lower Bound on the Migration Factor for Online Makespan Scheduling",
+      "authors": [
+        "Max A. Deppert",
+        "David Fischer",
+        "Corinna Mathwieser",
+        "José Verschae"
+      ],
+      "domain": "Formal Sciences",
+      "claim_or_lemma": "We show that every $(1+\\varepsilon)$-competitive algorithm has migration factor $β\\ge 2^{Ω(1/\\varepsilon)}$; in particular $β$ cannot be polynomial in $1/\\varepsilon$.",
+      "implicit_invariant": "The stated bound, algorithm, lower bound, optimal guarantee holds across all admissible inputs, tie-breaking rules, and carry-in/boundary states without unstated regularity assumptions.",
+      "suggested_verifier_plugin": "cs_algorithms",
+      "testable_edge_case_hint": "Search small finite instances (n <= 8, non-uniform weights, non-synchronous release / carry-in jobs, or adversarial tie-breaking) with a Python/SMT counterexample script and formalize any violation in Lean 4.",
+      "arxiv_url": "https://arxiv.org/abs/2612.11324",
+      "primary_category": "cs.DS",
+      "published": "2026-12-07T15:41:20Z",
+      "signal_score": 0.64,
+      "matched_signals": [
+        "bound",
+        "algorithm",
+        "lower bound",
+        "optimal"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.4472
+    },
+    {
+      "paper_id": "2612.11336",
+      "title": "Settling Pure Differentially Private Covariance Estimation",
+      "authors": [
+        "Tommaso d'Orsi",
+        "Gleb Novikov",
+        "Walter McKelvie"
+      ],
+      "domain": "Formal Sciences",
+      "claim_or_lemma": "We identify two meaningful sample-size regimes with qualitatively different behavior, and give a single efficient algorithm together with matching information-theoretic lower bounds throughout.",
+      "implicit_invariant": "The stated bound, algorithm, lower bound, optimal guarantee holds across all admissible inputs, tie-breaking rules, and carry-in/boundary states without unstated regularity assumptions.",
+      "suggested_verifier_plugin": "cs_algorithms",
+      "testable_edge_case_hint": "Search small finite instances (n <= 8, non-uniform weights, non-synchronous release / carry-in jobs, or adversarial tie-breaking) with a Python/SMT counterexample script and formalize any violation in Lean 4.",
+      "arxiv_url": "https://arxiv.org/abs/2612.11336",
+      "primary_category": "cs.LG",
+      "published": "2026-12-07T15:47:22Z",
+      "signal_score": 0.64,
+      "matched_signals": [
+        "bound",
+        "algorithm",
+        "lower bound",
+        "optimal"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.1961
+    },
+    {
+      "paper_id": "2612.11506",
+      "title": "Iterative Rounding for Determinant Maximization and Real Stable Polynomials",
+      "authors": [
+        "Nikhil Bansal",
+        "Wenzheng Li",
+        "Mohit Singh",
+        "Yuze Xu"
+      ],
+      "domain": "Formal Sciences",
+      "claim_or_lemma": "We give a deterministic polynomial-time $e^{O(d)}$-approximation algorithm for this problem, resolving the long-standing gap between estimation and approximation algorithms for general matroids and matching the known APX-hardness up to a constant in the exponent.",
+      "implicit_invariant": "The stated bound, algorithm, approximation, hardness guarantee holds across all admissible inputs, tie-breaking rules, and carry-in/boundary states without unstated regularity assumptions.",
+      "suggested_verifier_plugin": "cs_algorithms",
+      "testable_edge_case_hint": "Search small finite instances (n <= 8, non-uniform weights, non-synchronous release / carry-in jobs, or adversarial tie-breaking) with a Python/SMT counterexample script and formalize any violation in Lean 4.",
+      "arxiv_url": "https://arxiv.org/abs/2612.11506",
+      "primary_category": "cs.DS",
+      "published": "2026-12-07T17:07:57Z",
+      "signal_score": 0.64,
+      "matched_signals": [
+        "bound",
+        "algorithm",
+        "approximation",
+        "hardness"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.2887
+    },
+    {
+      "paper_id": "2612.11643",
+      "title": "An Efficient 1/4-Competitive Prophet Inequality for Subadditive Combinatorial Allocations",
+      "authors": [
+        "Twan Kroll",
+        "Calum MacRury",
+        "Rebecca Reiffenhäuser",
+        "Siddharth M. Sundaram"
+      ],
+      "domain": "Formal Sciences",
+      "claim_or_lemma": "This was then lifted by MacRury, Neogi, Pashkovich, Singla, Sundaram and Swamy (SODA 2027) from a purely existential result to an efficient algorithm, leaving the exact, optimal competitive ratio as the main open question.",
+      "implicit_invariant": "The stated bound, algorithm, upper bound, exact guarantee holds across all admissible inputs, tie-breaking rules, and carry-in/boundary states without unstated regularity assumptions.",
+      "suggested_verifier_plugin": "cs_algorithms",
+      "testable_edge_case_hint": "Search small finite instances (n <= 8, non-uniform weights, non-synchronous release / carry-in jobs, or adversarial tie-breaking) with a Python/SMT counterexample script and formalize any violation in Lean 4.",
+      "arxiv_url": "https://arxiv.org/abs/2612.11643",
+      "primary_category": "cs.DS",
+      "published": "2026-12-07T18:33:52Z",
+      "signal_score": 0.64,
+      "matched_signals": [
+        "bound",
+        "algorithm",
+        "upper bound",
+        "exact",
+        "optimal"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.198
+    }
+  ]
+}
